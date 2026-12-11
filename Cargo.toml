@@ -1,0 +1,27 @@
+[package]
+name = "bs3pro"
+version = "0.1.0"
+edition = "2021"
+description = "Linux controller for the FlyDigi BS3 Pro laptop cooler (Bluetooth LE) with GUI"
+license = "MIT"
+rust-version = "1.80"
+repository = "https://github.com/tsuderia/flydigi-bs3pro-linux"
+
+[[bin]]
+name = "bs3pro"
+path = "src/main.rs"
+
+[dependencies]
+bluer = { version = "0.17", features = ["bluetoothd"] }
+tokio = { version = "1", features = ["rt", "macros", "time", "sync", "signal"] }
+futures = "0.3"
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "wayland", "x11", "accesskit"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "6"
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = true

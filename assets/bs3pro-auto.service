@@ -1,0 +1,11 @@
+[Unit]
+Description=FlyDigi BS3 Pro automatic fan curve
+After=bluetooth.target
+
+[Service]
+ExecStart=/usr/bin/bs3pro auto
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

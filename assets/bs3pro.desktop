@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=BS3 Pro Control
+Name[ru]=Управление BS3 Pro
+GenericName=Laptop cooler control
+GenericName[ru]=Управление охлаждающей подставкой
+Comment=Fan, fan curve and RGB lighting for the FlyDigi BS3 Pro cooler
+Comment[ru]=Вентилятор, авто-кривая и RGB-подсветка подставки FlyDigi BS3 Pro
+Exec=bs3pro
+Icon=bs3pro
+Terminal=false
+Categories=Utility;System;HardwareSettings;
+Keywords=fan;cooler;flydigi;bs3;rgb;вентилятор;подставка;охлаждение;
+StartupWMClass=bs3pro
